@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230">
+<defs>
+ <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/></filter>
+ <clipPath id="cl"><rect width="300" height="230"/></clipPath>
+</defs>
+<g clip-path="url(#cl)">
+<g filter="url(#wob)" stroke="#1d1b26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+ <!-- cielo -->
+ <rect x="-10" y="-10" width="320" height="250" fill="#3d2a86" stroke="none"/>
+ <path d="M-5 62 C35 40 70 82 110 60 S180 38 220 70 S275 62 305 48 L305 112 C262 122 230 96 190 110 S112 132 72 106 S22 100 -5 116 Z" fill="#7b4cc2" stroke="none"/>
+ <path d="M-5 120 C45 104 85 140 132 124 S222 106 305 128 L305 180 L-5 180 Z" fill="#e2508a" stroke="none"/>
+ <path d="M-5 150 C50 138 90 160 140 150 S230 138 305 152 L305 190 L-5 190 Z" fill="#f2a65a" stroke="none"/>
+ <path d="M8 28 C38 12 60 44 90 28 S142 12 172 34" fill="none" stroke="#bfe6ff" stroke-width="7"/>
+ <path d="M40 84 C62 74 80 96 104 84" fill="none" stroke="#bfe6ff" stroke-width="5"/>
+ <path d="M190 128 C212 118 232 140 258 128 S290 120 305 126" fill="none" stroke="#ffd0e4" stroke-width="5"/>
+ <g fill="#ffe27a" stroke="none"><circle cx="30" cy="60" r="2.4"/><circle cx="120" cy="22" r="2"/><circle cx="175" cy="58" r="2.4"/><circle cx="80" cy="112" r="2"/><circle cx="285" cy="100" r="2"/><circle cx="20" cy="140" r="1.8"/></g>
+ <!-- luna -->
+ <circle cx="238" cy="52" r="31" fill="#ffe27a"/>
+ <circle cx="226" cy="44" r="6" fill="#f4c94f" stroke-width="2.2"/><circle cx="250" cy="64" r="4.5" fill="#f4c94f" stroke-width="2.2"/><circle cx="246" cy="38" r="3" fill="#f4c94f" stroke-width="2"/>
+ <!-- pipistrelli -->
+ <path d="M60 46 q6 -8 12 0 q6 -8 12 0 q-6 2 -12 8 q-6 -6 -12 -8z" fill="#1d1b26" stroke-width="1.5"/>
+ <path d="M190 22 q5 -6 10 0 q5 -6 10 0 q-5 2 -10 6 q-5 -4 -10 -6z" fill="#1d1b26" stroke-width="1.5"/>
+ <!-- prato -->
+ <path d="M-5 178 C60 162 120 184 180 172 S262 160 305 174 L305 240 L-5 240 Z" fill="#7fc9a4"/>
+ <path d="M26 206 q5 -11 10 0 q5 -11 10 0 M248 210 q5 -11 10 0 q5 -11 10 0 M100 214 q4 -9 8 0" fill="none" stroke-width="2.6"/>
+ <ellipse cx="148" cy="204" rx="78" ry="8" fill="#4f9a7a" stroke="none"/>
+ <!-- sedia a dondolo -->
+ <path d="M158 72 C160 58 196 58 198 72 L200 160 L156 160 Z" fill="#c0662f"/>
+ <path d="M166 76 L168 150 M178 74 L178 150 M190 76 L188 150" fill="none" stroke-width="2.4"/>
+ <path d="M96 160 L204 160 L204 172 L96 172 Z" fill="#a14f20"/>
+ <path d="M104 172 L110 196 M196 172 L190 196" fill="none" stroke-width="4"/>
+ <path d="M78 190 Q140 214 222 188" fill="none" stroke-width="6" stroke="#1d1b26"/>
+ <path d="M78 190 Q140 214 222 188" fill="none" stroke-width="2.4" stroke="#c0662f"/>
+ <!-- coda -->
+ <path d="M96 150 C70 150 62 128 74 116 C78 132 92 136 104 138 Z" fill="#8a8fc4"/>
+ <!-- corpo con scialle -->
+ <path d="M104 166 C98 130 118 112 146 112 C174 112 192 130 186 166 Z" fill="#e2508a"/>
+ <path d="M118 120 L146 150 L174 120" fill="none" stroke-width="2.6"/>
+ <circle cx="146" cy="150" r="4" fill="#ffe27a" stroke-width="2.2"/>
+ <!-- piedi -->
+ <ellipse cx="128" cy="170" rx="11" ry="6.5" fill="#8a8fc4"/><ellipse cx="166" cy="170" rx="11" ry="6.5" fill="#8a8fc4"/>
+ <!-- sciarpa che lavora -->
+ <path d="M130 140 L162 140 L166 182 L126 182 Z" fill="#ffd35a"/>
+ <path d="M129 152 L164 152 M128 164 L165 164 M127 175 L166 175" fill="none" stroke="#e8a92c" stroke-width="2.6"/>
+ <path d="M112 124 L152 146 M180 124 L140 146" fill="none" stroke="#1d1b26" stroke-width="5"/>
+ <path d="M112 124 L152 146 M180 124 L140 146" fill="none" stroke="#f4f1ff" stroke-width="2"/>
+ <ellipse cx="124" cy="138" rx="8" ry="7" fill="#8a8fc4"/><ellipse cx="168" cy="138" rx="8" ry="7" fill="#8a8fc4"/>
+ <!-- gomitolo e filo -->
+ <path d="M166 180 C190 200 208 170 232 190" fill="none" stroke="#e8a92c" stroke-width="2.6"/>
+ <circle cx="240" cy="192" r="13" fill="#ffd35a"/>
+ <path d="M230 186 C238 180 248 186 252 194 M232 198 C240 192 248 198 250 202" fill="none" stroke="#e8a92c" stroke-width="2.4"/>
+ <!-- orecchie -->
+ <path d="M121 84 L117 54 L140 74 Z" fill="#8a8fc4"/><path d="M171 84 L176 54 L152 74 Z" fill="#8a8fc4"/>
+ <path d="M123 76 L121 62 L132 72 Z" fill="#f7a8c4" stroke="none"/><path d="M169 76 L172 62 L160 72 Z" fill="#f7a8c4" stroke="none"/>
+ <!-- testa -->
+ <ellipse cx="146" cy="94" rx="31" ry="26" fill="#8a8fc4"/>
+ <circle cx="146" cy="65" r="11" fill="#f4f1ff"/>
+ <path d="M124 76 C132 66 160 66 168 76" fill="#f4f1ff"/>
+ <ellipse cx="146" cy="107" rx="16" ry="10.5" fill="#c9cbe8"/>
+ <ellipse cx="146" cy="100" rx="5.5" ry="3.8" fill="#1d1b26"/>
+ <path d="M137 110 Q146 117 155 110" fill="none" stroke-width="2.4"/>
+ <path d="M140 112 L142 117 L144 113 Z M148 113 L150 117 L152 112 Z" fill="#fff" stroke-width="1.4"/>
+ <circle cx="124" cy="104" r="4" fill="#f7a8c4" stroke="none"/><circle cx="168" cy="104" r="4" fill="#f7a8c4" stroke="none"/>
+ <circle cx="134" cy="89" r="8.5" fill="#e6f6ff" stroke-width="2.4"/><circle cx="158" cy="89" r="8.5" fill="#e6f6ff" stroke-width="2.4"/>
+ <path d="M142.5 89 L149.5 89" fill="none" stroke-width="2.4"/>
+ <circle cx="135" cy="90" r="2.4" fill="#1d1b26" stroke="none"/><circle cx="157" cy="90" r="2.4" fill="#1d1b26" stroke="none"/>
+</g>
+<rect width="300" height="230" filter="url(#grain)" opacity=".16"/>
+</g>
+</svg>
